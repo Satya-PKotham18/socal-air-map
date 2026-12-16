@@ -1,0 +1,13 @@
+[project]
+name = "socal-air-map"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "folium>=1.0.0",
+    "pandas>=3.1.2",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "scikit-learn>=1.10.0",
+    "streamlit>=1.68.0",
+    "streamlit-folium>=0.28.1",
+]
